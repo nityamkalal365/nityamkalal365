@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am currently a second year IT undergrad in MBM university and currently learning Machine learning and hands on experience with python
+I am currently a third year IT undergrad in MBM university and currently learning Machine learning and hands on experience with python
 
 
 ## 🌐 Socials:
